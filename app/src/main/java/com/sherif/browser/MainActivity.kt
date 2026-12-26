@@ -100,7 +100,7 @@ class MainActivity : Activity() {
             CookieManager.getInstance().setAcceptCookie(true)
             webViewClient = object : WebViewClient() {
                 override fun onPageStarted(view: WebView?, url: String?, favicon: android.graphics.Bitmap?) {
-                    showingHome = false
+                    showingHome = url == "https://sherif.browser/"
                     pageStatus.text = "جارٍ تحميل الصفحة…"
                 }
                 override fun onPageFinished(view: WebView?, url: String?) {
